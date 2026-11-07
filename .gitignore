@@ -1,0 +1,4 @@
+# Only the exported scores are published; the script holds phone numbers.
+*
+!.gitignore
+!maptap.json
