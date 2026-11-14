@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-13T13:00:00+01:00",
-  "last_message_id": 26053,
+  "generated_at": "2026-11-14T07:00:01+01:00",
+  "last_message_id": 26103,
   "players": [
     "Zed",
     "Nathan",
@@ -4075,6 +4075,19 @@
       ],
       "final": 840,
       "posted_at": "2026-11-13T10:21:20+01:00"
+    },
+    {
+      "date": "2026-11-14",
+      "player": "Daniel",
+      "rounds": [
+        97,
+        98,
+        100,
+        94,
+        97
+      ],
+      "final": 968,
+      "posted_at": "2026-11-14T06:03:52+01:00"
     }
   ]
 }
